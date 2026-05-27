@@ -1,0 +1,8 @@
+{
+  "name": "비칠이이 사내 규정 안내 챗봇",
+  "description": "비칠이이자산운용 주식회사의 취업규칙 및 제반 사내 규정을 조회, 직접 편집하고, 이를 실시간 대화로 안전하게 교차검증하는 챗봇 안내원",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
